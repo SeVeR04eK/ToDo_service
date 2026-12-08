@@ -4,7 +4,7 @@
 
 ![Health](../screenshots/health.png)
 
-### GET /health
+### GET /health/ready
 
 Request:
 ```
@@ -28,7 +28,7 @@ Response:
 
 **Note:** Use this endpoint for service monitoring and readiness checks in production environments.
 
-### GET /health
+### GET /health/live
 
 Request:
 ```
